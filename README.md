@@ -100,6 +100,9 @@ Instructions for popular tools:
 - **Gemini CLI (Manual Setup):** [If not using extensions](#gemini-cli-and-gemini-code-assist),
   edit `.gemini/settings.json` for a single project or `~/.gemini/settings.json` for
   all projects.
+- **[Rovo CLI](https://community.atlassian.com/forums/discussion/3315222/introducing-rovo-cli-beta):**
+  Run `rovo mcp` to edit `~/.rovo/mcp.json`. Add the `gcloud` entry above under
+  `mcpServers` and set `"transport": "stdio"` inside that entry.
 
 For **Visual Studio Code** edit the `.vscode/mcp.json` file in your workspace
 for a single project or your global user settings file for all projects:
